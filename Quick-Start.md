@@ -1,3 +1,15 @@
+***
+
+NOTE: DOCS NEED UPDATING - BETTER TO USE WORKING SIMPLE DEMO CODE AS A REFERENCE INSTEAD! :)
+
+[Demo SPA](https://kasargeant.github.io/unseen/demo/)
+
+[Source](https://github.com/kasargeant/unseen/tree/master/src/js/demo)
+
+
+***
+
+## OLD DOCS
 ## Introduction
 
 Unseen uses a typical Model-View-Controller architecture for it's composition.  The only addition to that trinity - is a simple JS object called the Schema - which contains the field/key names for the user-defined data together with whatever default values are required.
